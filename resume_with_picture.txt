@@ -1,0 +1,221 @@
+%-------------------------
+% Resume in Latex for Fresher
+% Author : Md.Mainul Islam Nerob
+% Based off of: https://github.com/jakegut/resume
+% License : MIT
+%------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{lmodern}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{wrapfig}
+\usepackage{graphicx}
+
+\input{glyphtounicode}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADING----------
+\begin{minipage}{0.14\textwidth}
+  \includegraphics[width=\linewidth]{IMG-20250318-WA0029-removebg.jpg} % <-- replace with your image file
+\end{minipage}
+\hfill
+\begin{minipage}{0.85\textwidth}
+  \begin{flushright}
+    \textbf{\Huge \scshape Md.Mainul Islam Nerob} \\ \vspace{8pt}
+    \textbf{\small \scshape Software Engineer} \\ \vspace{7pt}
+    \small 01705308689 $|$ 
+    \href{mailto:mdmainulislamnerob@gmail.com}{\textcolor{blue}{mdmainulislamnerob@gmail.com}} $|$
+    {Linkedin: }\href{https://www.linkedin.com/in/md-mainul-islam-nerob/}{\textcolor{blue}{Md Mainul Islam Nerob}} $|$
+    {Github: }\href{https://github.com/mainulislamnerob}{\textcolor{blue}{mainulislamnerob}} $|$
+    {Facebook: }\href{https://www.facebook.com/minerob52/}{\textcolor{blue}{Mainul Islam Nerob}}
+  \end{flushright}
+\end{minipage}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Green University of Bangladesh}{Purbachal American City, Rupganj}
+      {BSc. in Computer Science and Engineering - \textbf{2.83 CGPA (4th year running)}}{Feb. 2022 -- Present}
+      
+    \resumeSubheading
+      {Charfasson Govt College}{Charfasson, Bhola, Barisal}
+      {Higher Secondary School, Science - \textbf{5.00 GPA}}{Aug. 2018 -- Aug. 2020}
+    \resumeSubheading
+      {Aslampur Azahar Secondary School}{Charfasson, Bhola, Barisal}
+      {Secondary School, Science - \textbf{4.89 GPA}}{Jan. 2014 -- Mar. 2018}
+  \resumeSubHeadingListEnd
+
+%-----------CAREER OBJECTIVE-----------
+\section{Career Objective}
+\resumeSubHeadingListStart
+  \resumeItem{Final-year CSE student with expertise in Python, Django, and Odoo, and learning Prompt Engineering to build innovative AI-driven applications. Seeking opportunities to apply software development and AI/ML knowledge to deliver efficient solutions and drive company growth.}
+\resumeSubHeadingListEnd
+
+
+%-----------PROBLEM SOLVING-----------
+\section{Problem Solving}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Competitive Programming Profiles}{Jan 2024 - Present}
+      {}
+      {}
+      {}
+    \resumeItemListStart
+      \resumeItem{Codeforces Profile: \href{https://codeforces.com/profile/mdmainulislamnerob}{\textcolor{blue}{{@mdmainulislamnerob}}}} %\href{https://github.com/emonislive/codeforce-problems/tree/main/c\%2B\%2B}{\textcolor{blue}{{[GitHub Link]}}}}
+
+      \resumeItem{HackerRank Profile: \href{https://www.hackerrank.com/profile/mdmainulislamne1}{\textcolor{blue}{{@mdmainulislamne1}}}}
+            
+      \resumeItem{Beecrowd Profile: \href{https://judge.beecrowd.com/en/profile/799130}{\textcolor{blue}{{@mdmainulislamnerob52}}}}
+      %\href{https://github.com/emonislive/beecrowd-problems/tree/main/c\%2B\%2B}{\textcolor{blue}{{[GitHub Link]}}}}
+      
+      \resumeItem{LeetCode Profile: \href{https://leetcode.com/u/mdmainulislamnerob52/}{\textcolor{blue}{{@mdmainulislamnerob52}}}}
+      %\href{https://github.com/emonislive/leetcode-problems/tree/main/c\%2B\%2B}{\textcolor{blue}{{[GitHub Link]}}}}
+    \resumeItemListEnd
+
+    \resumeItem{Solved around 150 problems on platforms like LeetCode, Codeforces, Beecrowd, HackerRank.}
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+
+
+\resumeProjectHeading
+  {\textbf{Event Management System} $|$ \emph{Django, SQLite, HTML/CSS, Bootstrap}}{\href{https://github.com/mainulislamnerob/Event_Management_By_Django/tree/Midterm_exam}{\textcolor{blue}{[GitHub Link]}} $\vert$ \href{https://event-management-by-django.onrender.com}{\textcolor{blue}{[Live Demo]}}}
+  \resumeItemListStart
+    \resumeItem{Developed a role-based web app with custom user model, event creation, RSVP system, participant dashboard, and category management.}
+    \resumeItem{Integrated secure authentication with profile management and deployed on Render with static/media handling and CSRF protection.}
+  \resumeItemListEnd
+
+
+
+\resumeProjectHeading
+  {\textbf{Integrated Airport Software Solution} $|$ \emph{Python, Django, SQLite, HTML/CSS, Bootstrap}}{\href{https://github.com/mainulislamnerob/integrated-airport-software-solution}{\textcolor{blue}{[GitHub Link]}}}
+  \resumeItemListStart
+    \resumeItem{Built a centralized airport management system with modules for flights, staff, passengers, and ticketing.}
+    \resumeItem{Implemented role-based access, secure authentication, and modular MVT design for scalability.}
+  \resumeItemListEnd
+
+
+
+
+\resumeProjectHeading
+  {\textbf{Restaurant Recommendation using Foodpanda Dataset} $|$ \emph{Python, TensorFlow/Keras, NumPy, Pandas, Matplotlib}}{}
+  \resumeItemListStart
+    \resumeItem{Implemented data preprocessing pipelines using Pandas and NumPy for structured datasets.}
+    {\href{https://colab.research.google.com/drive/18G78hGDFq9W1637liO7PkfqZuxCKogQZ}{\textcolor{blue}{[Colab Link]}}}
+    \resumeItem{Applied deep learning techniques (TensorFlow/Keras) for classification and prediction tasks.}
+    \resumeItem{Visualized training metrics and model performance using Matplotlib/Seaborn.}
+  \resumeItemListEnd
+
+
+
+
+\resumeSubHeadingListEnd
+
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+       
+      \textbf{Languages}{: C/C++ , Python , SQL (MySQL,PSQL), JavaScript, HTML/CSS, R, LaTex} \\
+            \textbf{Developer Tools}{: Git, VS Code, PyCharm.} \textbf{Operating System}{: Linux (Distro: Debian), Windows 7/10/11} \\
+      \textbf{Frameworks}{: TailwindCSS, Django, Odoo. } \\
+
+      \textbf{Other Skills}{: Project Documentation, Cooking, Marketing, Public Speaking and Presentation in English}
+    }}
+
+    %-----------EXTRA-CURRICULAR ACTIVITIES-----------
+\section{Extra-Curricular Activities}
+\resumeSubHeadingListStart
+  \resumeItem{Publicity Coordinator, IEEE Student Branch, Green University of Bangladesh}
+  \resumeItem{Organized and promoted workshops, seminars, and academic activities through IEEE}
+\resumeSubHeadingListEnd
+
+  \end{itemize}
+
+\end{document}
